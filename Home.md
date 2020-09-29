@@ -1,5 +1,3 @@
-Welcome to the geoid wiki!
-
 The following picture shows how the globe is projected onto the 6 faces of the cube.  It is intended to be printed out, cut along the dotted line and wrapped in a cube.  The meaning of the symbols on each face are:
 
 * in the top-right is the face number as used in the geoid package
