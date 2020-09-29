@@ -7,7 +7,7 @@ The following picture shows how the globe is projected onto the 6 faces of the c
 * in the middle is the 2D plane projection for that face in a coordinate system where X points towards the viewer, Y points to the left and Z points up. the plus and minus signs indicate that the projection goes along the axis (plus) or in the opposite direction (minus).  The first axis corresponds to the U coordinate and the second to the V coordinate.
 * in the thick line in the middle indicates the Hilbert winding of the top-level part for that face.
 
-![Geoid Projections](https://i.imgur.com/pGs1J9p.png)
+![Geoid Projections](https://i.imgur.com/RZ10YIG.png)
 
 ----
 
@@ -135,7 +135,7 @@ Code to generate the picture above
 (define blank (dc (lambda (dc x y) (void)) s s))
 
 (define f0 (geoid-face-pict "0" "y⁺z⁺" "uv" 'south))
-(define f1 (geoid-face-pict "1" "z⁺x⁺" "vu" 'west))
+(define f1 (geoid-face-pict "1" "z⁺x⁻" "vu" 'west))
 (define f2 (geoid-face-pict "2" "y⁻x⁻" "uv" 'south))
 (define f3 (geoid-face-pict "3" "y⁻z⁻" "vu" 'west))
 (define f4 (geoid-face-pict "4" "z⁻x⁺" "uv" 'south))
