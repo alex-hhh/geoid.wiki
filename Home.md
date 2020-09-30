@@ -1,4 +1,4 @@
-The following picture shows how the globe is projected onto the 6 faces of the cube.  It is intended to be printed out, cut along the dotted line and wrapped in a cube.  
+The following picture shows how the globe is projected onto the 6 faces of the cube, labeling the geoid faces, projection planes and UV mapping directions. It is intended to be printed out, cut along the dotted line and wrapped in a cube.
 
 ![Geoid Projections](https://i.imgur.com/6P5pENR.png)
 
