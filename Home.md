@@ -1,3 +1,14 @@
+
+![Projecting On A Cube](https://i.imgur.com/7Cqrcqq.png)
+
+## Geoids on a map
+
+The following picture shows the geoid faces 0 and 1, the first cell on face 1 is subdivided several times:
+
+![Geoid 0 and 1 on the world map](https://i.imgur.com/6Aks5ep.png)
+
+## Faces
+
 The following picture shows how the globe is projected onto the 6 faces of the cube, labeling the geoid faces, projection planes and UV mapping directions. It is intended to be printed out, cut along the dotted line and wrapped in a cube.
 
 ![Geoid Projections](https://i.imgur.com/6P5pENR.png)
